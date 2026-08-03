@@ -1,0 +1,21 @@
+services:
+  ingestion-api:
+    build:
+      context: .
+      dockerfile: Dockerfile.api
+    container_name: workforce-ingestion-api
+    ports:
+      - "5000:5000"
+    volumes:
+      - ./landing_data:/app/landing_data
+
+  pyspark-pipeline:
+    build:
+      context: .
+      dockerfile: Dockerfile.spark
+    container_name: workforce-pyspark-pipeline
+    volumes:
+      - ./landing_data:/app/landing_data
+      - ./output:/app/output
+    depends_on:
+      - ingestion-api

@@ -1,0 +1,26 @@
+[
+    {
+        "employee_id": 1001,
+        "name": "Melvita Louis",
+        "department": "Engineering",
+        "salary": 85000.0,
+        "email_hashed": "d8d365842eeda484ceed3c4522d8acb8c05a8a4f2e10651f075c40217054a984",
+        "processed_at": "2026-08-03 08:57:06.16903"
+    },
+    {
+        "employee_id": 1002,
+        "name": "Jaison Louis",
+        "department": "Engineering",
+        "salary": 90000.0,
+        "email_hashed": "aa090687e0ab9ee1579fa4ff96bd03b226f9e017b126f40aa26b231e4046854f",
+        "processed_at": "2026-08-03 08:57:06.16903"
+    },
+    {
+        "employee_id": 1003,
+        "name": "Wilson Louis",
+        "department": "Finance",
+        "salary": 95000.0,
+        "email_hashed": "510f87f37d9bc84d9c302245db0672c5ae6304d8af4e878481d66ed1d6f1f0ac",
+        "processed_at": "2026-08-03 08:57:06.16903"
+    }
+]

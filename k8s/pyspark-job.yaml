@@ -1,0 +1,21 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: workforce-pyspark-job
+spec:
+  template:
+    spec:
+      containers:
+      - name: pyspark-pipeline
+        image: workforce-data-pipeline-pyspark-pipeline:latest
+        imagePullPolicy: IfNotPresent
+        command: ["python", "pipeline.py"]
+        volumeMounts:
+        - name: landing-vol
+          mountPath: /app/landing_data
+      restartPolicy: Never
+      volumes:
+      - name: landing-vol
+        configMap:
+          name: raw-landing-data
+  backoffLimit: 1

@@ -1,0 +1,13 @@
+FROM python:3.11-slim
+
+WORKDIR /app
+
+# Install Flask and Requests
+RUN pip install --no-cache-dir flask requests
+
+# Copy API app file
+COPY app.py .
+
+EXPOSE 5000
+
+CMD ["python", "app.py"]

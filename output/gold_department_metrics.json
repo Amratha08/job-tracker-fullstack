@@ -1,0 +1,12 @@
+[
+    {
+        "department": "Engineering",
+        "total_employees": 2,
+        "average_salary": 87500.0
+    },
+    {
+        "department": "Finance",
+        "total_employees": 1,
+        "average_salary": 95000.0
+    }
+]
